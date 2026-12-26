@@ -1,0 +1,11 @@
+# Preserve the original byte sequences, including the CSV line endings.
+*.csv -text
+*.py -text
+*.json -text
+*.pdf binary
+*.npz binary
+*.md text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+SHA256SUMS text eol=lf

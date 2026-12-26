@@ -1,0 +1,50 @@
+{
+  "config": {
+    "seed": 20261005,
+    "dt": 0.01,
+    "nsub": 5,
+    "duration": 45.0,
+    "mu": 3.0,
+    "filter_weight": 0.005,
+    "k1": 0.7,
+    "k2": 0.8,
+    "k3": 10.0,
+    "adapt_d": 1.0,
+    "adapt_c": 0.1,
+    "adapt_b": 2.0,
+    "response": 0.15,
+    "input_xy": 4.0,
+    "input_z": 3.0,
+    "eps": 0.05,
+    "dlow": 0.1,
+    "dhigh": 0.3,
+    "clow": 0.02,
+    "chigh": 0.06,
+    "bmax": 0.25,
+    "kappa": 1.5,
+    "decay": 3.0,
+    "reserve_guard": 0.0005,
+    "reference_gain": 0.8,
+    "rate_max": 1.5,
+    "q_goal": 4.0,
+    "r_action": 0.4,
+    "local_gain": 1.2,
+    "hocbf_beta": 2.0
+  },
+  "certificate": {
+    "cap": 0.2583855790025567,
+    "interval_L": 5.329048666355406,
+    "coefficient_abs_bounds": [
+      0.03632089764038002,
+      1.2668018734940787,
+      2.5631774883244742,
+      1.939296908616652
+    ],
+    "robust_headroom": 2.75,
+    "initial_parameter_energy": 0.067875,
+    "maximum_input_deviation": 2.7088429199637343,
+    "certificate": "analytic interval enclosure + weighted Cauchy-Schwarz",
+    "initial_energy_fits_input_cap": true,
+    "known_linear_port_score": 0.5323181758360667
+  }
+}
